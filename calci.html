@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./calci.css">
+
+    <title>OG Scientific Calculator</title>
+    <style>
+    body {
+  background-color: teal;
+  color: black;
+  transition: background-color 0.3s ease, color 0.5s ease;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+
+    
+}
+</style>
+</head>
+<body >
+    <p style="text-align: center;text-shadow: #121212;">For history keep scrolling!</p>
+        <button id = "darkModeBtn">🌙 Dark Mode</button>
+    
+    <div id = "calculator"  style="background-color: rgb(from rgb(1, 1, 34) r g b);">
+        <input type="text" id = "display" readonly >
+       <div class = "button-container">
+         <button class="button">C</button>
+        <button class = "button">1</button>
+        <button class = "button">2</button>
+        <button class ="button">3</button>
+        <button class = "button">4</button>
+        <button class ="button">5</button>
+        <button class=" button">6</button>
+        <button class= "button">7</button>
+        <button class =" button">8</button>
+        <button class =" button">9</button>
+        <button class=" button"> +</button>
+        <button class =" button">-</button>
+        <button class=" button">*</button>
+        <button class =" button">/</button>
+        <button class =" button">=</button>
+        <button class =" button">0</button>
+        <button class=" button">.</button>
+        <button class="button">⌫</button>
+        <button class="button">%</button>
+
+        <div class="scientific-buttons">
+             <button class="button">√</button>
+              <button class="button">x²</button>
+               <button class="button">sin</button>
+                <button class="button">cos</button>
+                 <button class="button">tan</button>
+                  <button class="button">log</button>
+
+                 </div>
+                  <div class="logical-buttons">
+                     <button class="button">∧</button> 
+                     <button class="button">v</button>
+                      <button class="button">¬</button>
+                     </div>
+
+
+<button class ="button" onclick ="calculate()"></button>
+</div>
+    </div>
+    <div  style ="top: 5px;right:5px;" id = "history">
+        <h3>History</h3>
+        <ul id = "historyList"></ul>
+    </div>
+    <script src="./calci.js"></script>
+
+    
+</body>
+</html>

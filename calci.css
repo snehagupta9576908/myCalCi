@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial,sans-serif;
+}
+#calculator{
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    width :320px;
+    padding :20px;
+    margin:50px auto;
+    background: rgba(255, 255, 255, 0.6);
+   box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+   color: black;
+
+}
+#display{
+    margin-bottom:15px;
+    width:100%;
+    height :50px;
+    font-size: 1.4rem;
+    text-align: right;
+    padding : 10px;
+    border-radius: 10px;
+    border :none;
+    outline:none;
+    background: rgba(255, 255, 255, 0.9);
+    
+}
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.button{
+    padding: 15px;
+     font-size: 1.2rem;
+     border: none;
+     border-radius: 10px;
+     cursor: pointer;
+     background: #007bff;
+     color: white;
+     transition: transform 0.2s; background : 0.3s;
+   }
+
+
+   .button:hover {
+
+ transform: scale(1.05);
+  background: #0056b3;
+}
+.scientific-buttons, .logical-buttons {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.scientific-buttons .button {
+  background: #17a2b8;
+}
+.scientific-buttons .button:hover {
+  background: #11707f;
+}
+
+/* Logical buttons style */
+.logical-buttons .button {
+  background: #28a745;
+}
+.logical-buttons .button:hover {
+  background: #1e7e34;
+}
+
+.button:nth-child(1){
+    background: #ff5252;
+    color:white;
+}
+.button:nth-child(1):hover{
+  background: #e53935;
+}
+.button:nth-last-child(3){
+    background: #4caf50;
+    color:white;
+}
+.button:nth-last-child(1):hover{
+  background: #e388e3;
+}
+.button-container{
+    display :flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+#history {
+  margin-right:5px;
+  margin-top: 15px;
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  max-height: 150px;
+  overflow-y: auto;
+  color: white;
+}
+
+#history h3 {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+#history ul {
+  list-style: none;
+  padding-right: 5px;
+}
+
+#history li {
+  padding-right: 5px ;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
